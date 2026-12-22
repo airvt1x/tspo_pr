@@ -1,0 +1,74 @@
+.dash {width:min(1200px,92%); margin:40px auto 80px; color:#142f45; overflow-wrap:anywhere; line-height:1.55}
+.dash * {min-width:0}
+.dash h1 {font-size:clamp(30px,3.8vw,52px);line-height:1.12;letter-spacing:-.05em}
+.dash h2 {font-size:clamp(19px,2vw,25px);line-height:1.25;letter-spacing:-.035em;margin:8px 0}
+.dash button {cursor:pointer;font:inherit;color:inherit;background:none;border:0}
+.dash button:disabled {opacity:.55;cursor:wait}
+.dash .dash-primary,.dash .dash-secondary,.dash-tabs button,.admin-nav nav button {display:inline-flex;align-items:center;gap:12px;padding:12px 18px;font-size:14px;font-weight:650;border-radius:10px;background:#e6f3f4;color:#086763}
+.dash .dash-primary,.dash .dash-secondary:hover,.dash-tabs [aria-pressed=true] {background:#08716e;color:white}
+.dash .dash-primary:hover {background:#134356}
+.dash .dash-text {color:#086763;text-decoration:underline;text-underline-offset:3px;padding:10px;font-size:14px;font-weight:600}
+.dash .dash-danger,.dash-error {color:#963d30}
+.dash-error,.dash-notice,.dash-record-note,.auth-demo {padding:14px 18px;border-radius:10px;background:#eaf6f3;margin:16px 0}
+.dash-error {background:#faece9}
+.dash-split,.dash-user,.dash-top,.dash-tabs {display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.dash-top,.dash-split {justify-content:space-between}
+.dash-top {margin-bottom:28px}
+.dash-card,.auth-layout,.dash-message {border:1px solid #d6e5e8;background:white;border-radius:18px;padding:clamp(18px,2.4vw,32px);margin-block:18px}
+.dash-card > p,.dash-subtle,.dash small,.dash dt {font-size:14px;color:#496677}
+.dash-eyebrow {color:#08716e;font-size:11px;text-transform:uppercase;letter-spacing:.11em;font-weight:700}
+.dash-form,.dash label,.dash-message,.dash-empty,.auth-demo,.patient-side {display:grid;gap:16px}
+.dash label {font-size:14px;gap:6px;font-weight:600}
+.dash :is(input,textarea,select) {border:1px solid #adc7ce;border-radius:8px;padding:12px;width:100%;background:#fbfdfd;color:inherit;font:inherit;font-weight:450}
+.dash input:focus,.dash textarea:focus,.dash select:focus {outline:2px solid #08716e;outline-offset:1px}
+.dash-controls,.dash-fields,.patient-layout,.admin-layout,.auth-layout {display:grid;gap:24px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.dash-controls {margin-bottom:12px}
+.admin-layout {grid-template-columns:225px 1fr}
+.patient-layout {grid-template-columns:1fr 320px}
+.admin-nav,.auth-side {background:#14384e;color:white;padding:28px;border-radius:18px}
+.admin-nav,.patient-side {align-self:start;position:sticky;top:20px}
+.admin-nav strong,.admin-nav small {display:block}
+.admin-nav small,.auth-side .dash-eyebrow {color:#b4e8df}
+.admin-nav nav {display:grid;gap:5px;margin:24px 0}
+.admin-nav nav button,.admin-nav .dash-text {background:none;color:white;text-align:left}
+.admin-nav nav button:hover,.admin-nav nav button[aria-pressed=true] {background:#236074}
+.auth-layout {max-width:920px;margin:60px auto;padding:0;gap:0;overflow:hidden}
+.auth-side,.auth-panel {padding:clamp(25px,4vw,58px)}
+.auth-side {border-radius:0;display:flex;flex-direction:column;gap:18px}
+.auth-side h2 {font-size:clamp(30px,3vw,44px)}
+.auth-side a {display:flex;align-items:center;gap:12px;margin-top:auto}
+.auth-panel h1 {font-size:34px;margin:15px 0 25px}
+.auth-demo {gap:4px;font-size:14px}
+.dash-message,.dash-empty {justify-items:start}
+.dash-defs {display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:16px;margin:20px 0}
+.dash dd {margin:0;font-weight:620}
+.dash-status {border-radius:24px;padding:6px 12px;color:#195574;background:#e5f4fc;font-size:13px;font-weight:650}
+.dash-status[data-status=confirmed] {background:#def6eb;color:#12654a}
+.dash-status[data-status=cancelled] {background:#faece9;color:#943e38}
+.dash-status[data-status=in_progress] {background:#fff0d4;color:#845009}
+.dash-history {margin-block:18px;border-top:1px solid #dbe8eb;padding-top:14px;font-size:14px}
+.dash-history summary {cursor:pointer;color:#08716e}
+.dash-history li {display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.dash-editor {margin-top:22px}
+.dash-bar {display:grid;grid-template-columns:120px 1fr 28px;gap:12px;align-items:center;margin-top:16px;font-size:14px}
+.dash-bar meter {width:100%;height:24px}
+.dash-bar meter::-webkit-meter-optimum-value {background:#11847c}
+.dash .dash-row {display:block;text-align:left;padding:15px 0;border-bottom:1px solid #d6e5e8;width:100%;color:#086763}
+.dash .dash-row:hover {text-decoration:underline}
+.dash-avatar {padding:7px 13px;border-radius:50%;background:#daf0ee}
+@media(max-width:850px) {
+.admin-layout,.patient-layout,.auth-layout {grid-template-columns:1fr}
+.admin-nav,.patient-side {position:static}
+.admin-nav {padding:18px}
+.admin-nav nav {display:flex;flex-wrap:wrap;margin:8px 0}
+.admin-nav nav button {padding:8px 10px}
+.auth-side h2 {font-size:26px;margin:0}
+.auth-side {gap:8px}
+.dash,.auth-layout {margin-block:18px 34px}
+}
+@media(max-width:540px) {
+.dash-controls,.dash-fields {grid-template-columns:1fr;gap:14px}
+.dash-top,.dash-split {align-items:start;flex-direction:column}
+.dash-tabs {gap:5px}
+.dash-tabs button {padding:10px;font-size:13px}
+}

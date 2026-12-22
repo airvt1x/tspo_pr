@@ -1,0 +1,33 @@
+node_modules/
+dist/
+.npm-cache/
+.vite/
+coverage/
+*.log
+
+# Локальные данные и настройки
+data/
+*.sqlite*
+*.db
+*.db-*
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+
+# Материалы для защиты и локальные проверки
+.qa/
+Makety/
+*.pptx
+*.docx
+*.pdf
+*.zip
+/Mega-Med-Title*.png
+~$*
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
